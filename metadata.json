@@ -1,0 +1,5 @@
+{
+  "name": "CsvTitan - 10M Record Analyzer",
+  "description": "High-performance, offline CSV analyzer capable of searching, filtering, and sorting 10+ million records using Web Workers.",
+  "requestFramePermissions": []
+}
